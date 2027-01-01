@@ -50,3 +50,4 @@ ready-to-run inference image out.
 - `huggingface-hub`: 2.2.0 → 2.3.0 ([#2](https://github.com/leifdenby/mlcast-inference-container-builder/pull/2))
 - `ruff`: 0.17.0 → 0.17.2 ([#2](https://github.com/leifdenby/mlcast-inference-container-builder/pull/2))
 - `fastapi`: 0.143.0 → 0.162.0 ([#2](https://github.com/leifdenby/mlcast-inference-container-builder/pull/2))
+- `[crambl/dependabot-changelog-writer](https://github.com/crambl/dependabot-changelog-writer)`: 1.3.1 → 1.4.0 ([#4](https://github.com/leifdenby/mlcast-inference-container-builder/pull/4))
