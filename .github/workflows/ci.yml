@@ -98,7 +98,7 @@ jobs:
 
       - name: Install uv
         # Exact version: since v8, setup-uv publishes no floating major tags.
-        uses: astral-sh/setup-uv@v10.2.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: ${{ needs.setup.outputs.uv }}
           python-version: ${{ needs.setup.outputs.python }}
@@ -140,7 +140,7 @@ jobs:
       - name: Install uv and Python
         # Creates .venv and puts it on PATH for every later step; the cache key comes
         # from uv.lock.
-        uses: astral-sh/setup-uv@v10.2.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: ${{ needs.setup.outputs.uv }}
           python-version: ${{ matrix.python == 'container' && needs.setup.outputs.python || matrix.python }}
@@ -170,7 +170,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install uv and Python
-        uses: astral-sh/setup-uv@v10.2.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: ${{ needs.setup.outputs.uv }}
           python-version: ${{ needs.setup.outputs.python }}
@@ -221,7 +221,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install uv and Python
-        uses: astral-sh/setup-uv@v10.2.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: ${{ needs.setup.outputs.uv }}
           python-version: ${{ needs.setup.outputs.python }}

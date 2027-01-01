@@ -50,3 +50,4 @@ ready-to-run inference image out.
 - `huggingface-hub`: 2.2.0 → 2.3.0 ([#2](https://github.com/leifdenby/mlcast-inference-container-builder/pull/2))
 - `ruff`: 0.17.0 → 0.17.2 ([#2](https://github.com/leifdenby/mlcast-inference-container-builder/pull/2))
 - `fastapi`: 0.143.0 → 0.162.0 ([#2](https://github.com/leifdenby/mlcast-inference-container-builder/pull/2))
+- `[astral-sh/setup-uv](https://github.com/astral-sh/setup-uv)`: 10.2.0 → 10.4.2 ([#5](https://github.com/leifdenby/mlcast-inference-container-builder/pull/5))
